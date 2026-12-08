@@ -3,6 +3,8 @@
 
 🚀 **[Live Interactive Demo](https://biosignal-fm-qussai-bme.streamlit.app/)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/qussai-bme/biosignal-fm?utm_source=readme&utm_medium=badge)
+
 > **BioSignal-FM is a modular, research-only platform for reproducible multimodal biosignal workflows.** It provides signal contracts, modality-aware preprocessing, representation-learning components, protocol-aware evaluation utilities, and provenance controls for auditable research development.
 
 BioSignal-FM **does not claim** that this repository contains a scientifically validated foundation model, a clinical device, a diagnostic system, or a regulatory-cleared product. Real-data performance claims require a documented dataset, license, protocol, split, seeds, baselines, and reproducible artifacts.
